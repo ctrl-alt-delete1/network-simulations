@@ -1,0 +1,26 @@
+! Static addressing and services - set through the Packet Tracer GUI
+
+! Server0 (Desktop > IP Configuration, static)
+!   IP Address:      192.168.10.10
+!   Subnet Mask:     255.255.255.0
+!   Default Gateway: 192.168.10.1
+!   DNS Server:      192.168.10.10
+
+! Server0 > Services > DHCP (On)
+!   Pool Name:       OfficePool
+!   Default Gateway: 192.168.10.1
+!   DNS Server:      192.168.10.10
+!   Start IP:        192.168.10.100
+!   Subnet Mask:     255.255.255.0
+
+! Server0 > Services > DNS (On)
+!   Name: printer.office.local   Type: A Record   Address: 192.168.10.11
+
+! Printer0 (Config > Settings, static)
+!   IP Address:      192.168.10.11
+!   Subnet Mask:     255.255.255.0
+!   Default Gateway: 192.168.10.1
+!   DNS Server:      192.168.10.10
+
+! PC0 and PC1 (Desktop > IP Configuration)
+!   DHCP
